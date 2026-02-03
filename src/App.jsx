@@ -67,7 +67,7 @@ function App() {
             {loading ? (
               <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
             ) : (
-              <img src="images/icon-arrow.svg" alt="search" />
+              <img src="images/icon-arrow.svg" alt="" />
             )}
           </button>
         </div>
