@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 import MapView from "./components/MapView.jsx";
-import arrowIcon from "../assets/icon-arrow.svg";
+import arrowIcon from "./assets/icon-arrow.svg";
 
 
 const API_KEY = import.meta.env.VITE_IPIFY_API_KEY;
