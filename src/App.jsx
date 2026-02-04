@@ -1,7 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
 import MapView from "./components/MapView.jsx";
-// import arrowIcon from "./assets/icon-arrow.svg";
 
 
 const API_KEY = import.meta.env.VITE_IPIFY_API_KEY;
@@ -64,12 +63,12 @@ function App() {
           <button
             onClick={fetchIP}
             disabled={loading}
-            className="bg-black px-5 grid place-items-center hover:bg-zinc-800 transition disabled:opacity-60"
+            className="bg-black px-5 grid place-items-center text-xl text-bold hover:bg-zinc-800 transition disabled:opacity-60"
           >
             {loading ? (
               <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
             ) : (
-              <img src="images/icon-arrow.svg" alt="search" />
+              "Search"
             )}
           </button>
         </div>
