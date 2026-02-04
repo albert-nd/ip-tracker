@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 import MapView from "./components/MapView.jsx";
-import arrowIcon from "./assets/icon-arrow.svg";
+// import arrowIcon from "./assets/icon-arrow.svg";
 
 
 const API_KEY = import.meta.env.VITE_IPIFY_API_KEY;
@@ -13,8 +13,8 @@ function App() {
   const [error, setError] = useState("");
 
   const isValidIP = (value) => {
-    const ipv4 =
-      /^(25[0-5]|2[0-4]\d|[01]?\d?\d)(\.(25[0-5]|2[0-4]\d|[01]?\d?\d)){3}$/;
+    const ipv4 =/^(25[0-5]|2[0-4]\d|[01]?\d?\d)(\.(25[0-5]|2[0-4]\d|[01]?\d?\d)){3}$/;
+      
     return ipv4.test(value);
   };
 
@@ -69,7 +69,7 @@ function App() {
             {loading ? (
               <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
             ) : (
-              <img src={arrowIcon} alt="search" />
+              <img src="images/icon-arrow.svg" alt="search" />
             )}
           </button>
         </div>
