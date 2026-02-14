@@ -47,7 +47,7 @@ function App() {
     {/* HERO */}
     <div className="relative h-[300px] md:h-[320px] bg-[url('/images/pattern-bg-mobile.png')] md:bg-[url('/images/pattern-bg-desktop.png')] bg-cover bg-center">
       <div className="absolute inset-0 flex flex-col items-center pt-8 px-4 text-white">
-        <h1 className="text-2xl md:text-3xl font-bold mb-6 tracking-wide">
+        <h1 className="text-2xl md:text-3xl font-bold mb-6 tracking-wider">
           IP ADDRESS TRACKER
         </h1>
 
